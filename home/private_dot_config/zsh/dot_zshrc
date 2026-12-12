@@ -1,0 +1,4 @@
+# Load interactive configuration in filename order.
+for f in "$ZDOTDIR"/rc.d/*(N); do
+  source "$f"
+done
